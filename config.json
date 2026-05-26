@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smssncrypt",
+        "uuid": 1711744,
+        "checksum": "36ps9"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
